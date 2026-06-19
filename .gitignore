@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# 环境变量（不要上传API密钥到GitHub）
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 测试文件
+test_rag.py
+测试报告.md
+测试总结报告.md
+手动测试指南.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
